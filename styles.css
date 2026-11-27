@@ -179,3 +179,19 @@ button:hover {
    one full circle every 10 seconds at a steady speed, forever, but
    only while the mouse is over it. When the mouse leaves, it should
    stop where it is, not jump back to the start. */
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.sun {
+  animation: spin 10s linear infinite;
+  animation-play-state: paused;
+}
+.sun:hover {
+  animation-play-state: running;
+}
