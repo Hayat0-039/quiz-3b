@@ -147,7 +147,11 @@ footer {
    grow to 1.1 times its size and its background should change to
    #b5835a. Use a transition so the change takes 0.3 seconds instead of
    happening instantly, both on the way in and on the way out. */
-
+button:hover {
+  transform: scale(1.1);
+  background-color: #b5835a;
+  transition: transform 0.3s,  background-color 0.3s;
+}
 
 
 /* TASK 3: Write a keyframe animation called float. Both clouds should
